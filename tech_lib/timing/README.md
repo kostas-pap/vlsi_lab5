@@ -1,0 +1,9 @@
+# Timing models used in the lab
+
+`tech_lib/cells.v` contains the Verilog models for the cells in both Liberty files. It preserves the cells' Boolean and sequential functions and adds simple `specify` paths that Icarus can annotate. Time is in 1 ps units with 1 fs precision. Compile with `iverilog -g2012 -gspecify -Ttyp`. [ASAP7 license](../LICENSE_ASAP7.txt)
+
+OpenSTA writes `build/native.sdf`. Run `python3 scripts/prepare_icarus_sdf.py build/native.sdf build/design.sdf` to prepare the file the testbench loads. For each cell instance and pin pair, the converter takes the largest nonnegative rise and fall delays independently across conditions and min/typ/max fields. It repeats those values in all three fields and matches the active edge on flip-flop and latch clock paths. The converted file contains cell propagation delays on ideal wires. The lab's clocked STA report gives the worst setup path. A simulated path can combine delays from different conditions, so its measured delay and glitches can differ from a fully conditional simulation.
+
+The full VCD retains the testbench's time-zero integer `period_ps` for power analysis. VCD timestamps use 1 fs precision. The value of `period_ps` is in picoseconds.
+
+With the tested Icarus 12.0, the original ASAP7 flip-flop model uses unsupported edge-sensitive `ifnone` paths and leaves delayed clock/data signals from timing checks undriven. The teaching model uses a simple edge-triggered function with an annotatable clock-to-Q delay. OSS-CVC is an alternative that can annotate conditional paths given matching models. Its compiled mode needs `+sdf_during_sim` for variable `$sdf_annotate` arguments. [CVC SDF implementation](https://github.com/cambridgehackers/open-src-cvc/blob/master/src/v_sdf.c) · [CVC annotation options](https://github.com/cambridgehackers/open-src-cvc/blob/master/src/cvc_wrhelp.h)
