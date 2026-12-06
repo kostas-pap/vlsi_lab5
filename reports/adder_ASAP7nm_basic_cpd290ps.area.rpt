@@ -1,0 +1,28 @@
+
+8. Printing statistics.
+
+=== adder ===
+
+   Number of wires:                111
+   Number of wire bits:            141
+   Number of public wires:          31
+   Number of public wire bits:      61
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 89
+     INVx1_ASAP7_75t_R               2
+     INVx2_ASAP7_75t_R               2
+     INVxp33_ASAP7_75t_R            11
+     INVxp67_ASAP7_75t_R             2
+     NAND2xp33_ASAP7_75t_R           8
+     NAND2xp5_ASAP7_75t_R           12
+     NAND3xp33_ASAP7_75t_R           1
+     NOR2x1_ASAP7_75t_R              3
+     NOR2x1p5_ASAP7_75t_R            1
+     NOR2xp33_ASAP7_75t_R           40
+     NOR3xp33_ASAP7_75t_R            6
+     NOR4xp75_ASAP7_75t_R            1
+
+   Chip area for module '\adder': 5.365440
+

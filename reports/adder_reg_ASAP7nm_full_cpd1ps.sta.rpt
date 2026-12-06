@@ -1,0 +1,33 @@
+Startpoint: _115_ (rising edge-triggered flip-flop clocked by core)
+Endpoint: _104_ (rising edge-triggered flip-flop clocked by core)
+Path Group: core
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000   clock core (rise edge)
+   0.000    0.000   clock network delay (ideal)
+   0.000    0.000 ^ _115_/CLK (DFFHQNx1_ASAP7_75t_R)
+  60.075   60.075 ^ _115_/QN (DFFHQNx1_ASAP7_75t_R)
+  27.535   87.610 ^ _064_/Y (XOR2x1_ASAP7_75t_R)
+  25.913  113.523 v _065_/Y (A2O1A1Ixp33_ASAP7_75t_R)
+  29.757  143.280 ^ _070_/Y (A2O1A1O1Ixp25_ASAP7_75t_R)
+  29.231  172.511 v _073_/Y (O2A1O1Ixp33_ASAP7_75t_R)
+  33.735  206.245 ^ _074_/Y (MAJIxp5_ASAP7_75t_R)
+  29.607  235.852 ^ _079_/Y (MAJx2_ASAP7_75t_R)
+   0.000  235.852 ^ _104_/D (DFFHQNx1_ASAP7_75t_R)
+          235.852   data arrival time
+
+   1.000    1.000   clock core (rise edge)
+   0.000    1.000   clock network delay (ideal)
+   0.000    1.000   clock reconvergence pessimism
+            1.000 ^ _104_/CLK (DFFHQNx1_ASAP7_75t_R)
+  -8.264   -7.264   library setup time
+           -7.264   data required time
+-----------------------------------------------------------
+           -7.264   data required time
+         -235.852   data arrival time
+-----------------------------------------------------------
+         -243.117   slack (VIOLATED)
+
+

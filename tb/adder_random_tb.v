@@ -22,7 +22,6 @@ module adder_tb;
         setup_simulation;
         $dumpvars(0, adder_tb);
         #(period_ps);
-        //Add the loop that drives a pair and calls check_pair.
         for (draw = 0; draw < 5000; draw = draw + 1) begin
             {a, b} = $random(seed);
             check_pair;

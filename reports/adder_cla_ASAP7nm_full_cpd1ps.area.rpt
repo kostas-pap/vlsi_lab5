@@ -1,0 +1,28 @@
+
+8. Printing statistics.
+
+=== adder_cla ===
+
+   Number of wires:                 43
+   Number of wire bits:             86
+   Number of public wires:          19
+   Number of public wire bits:      62
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 33
+     A2O1A1Ixp33_ASAP7_75t_R         2
+     A2O1A1O1Ixp25_ASAP7_75t_R       2
+     AND2x2_ASAP7_75t_R              3
+     AOI21xp33_ASAP7_75t_R           2
+     INVxp33_ASAP7_75t_R             2
+     MAJIxp5_ASAP7_75t_R             1
+     MAJx2_ASAP7_75t_R               1
+     NAND2xp33_ASAP7_75t_R           3
+     NOR2xp33_ASAP7_75t_R            4
+     XNOR2xp5_ASAP7_75t_R            9
+     XOR2x2_ASAP7_75t_R              1
+     XOR2xp5_ASAP7_75t_R             3
+
+   Chip area for module '\adder_cla': 3.309660
+
