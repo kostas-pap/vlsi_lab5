@@ -1,0 +1,28 @@
+Startpoint: a_i[1] (input port)
+Endpoint: sum_o[8] (output port)
+Path Group: path delay
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000 v input external delay
+   0.000    0.000 v a_i[1] (in)
+  27.307   27.307 v _25_/Y (XOR2xp5_ASAP7_75t_R)
+  28.081   55.388 ^ _28_/Y (A2O1A1Ixp33_ASAP7_75t_R)
+  24.889   80.277 v _34_/Y (A2O1A1O1Ixp25_ASAP7_75t_R)
+  37.396  117.673 ^ _40_/Y (A2O1A1O1Ixp25_ASAP7_75t_R)
+  37.860  155.533 v _44_/Y (OAI21xp33_ASAP7_75t_R)
+  36.374  191.907 v _45_/Y (MAJx2_ASAP7_75t_R)
+   0.000  191.907 v sum_o[8] (out)
+          191.907   data arrival time
+
+ 300.000  300.000   max_delay
+   0.000  300.000   output external delay
+          300.000   data required time
+-----------------------------------------------------------
+          300.000   data required time
+         -191.907   data arrival time
+-----------------------------------------------------------
+          108.093   slack (MET)
+
+

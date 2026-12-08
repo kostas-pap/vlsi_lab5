@@ -1,0 +1,38 @@
+Startpoint: a_i[1] (input port)
+Endpoint: sum_o[7] (output port)
+Path Group: path delay
+Path Type: max
+
+   Delay     Time   Description
+-----------------------------------------------------------
+   0.000    0.000 v input external delay
+   0.000    0.000 v a_i[1] (in)
+  14.040   14.040 ^ _086_/Y (INVxp33_ASAP7_75t_R)
+  21.038   35.077 v _088_/Y (NOR2xp33_ASAP7_75t_R)
+  31.360   66.437 ^ _092_/Y (NOR4xp25_ASAP7_75t_R)
+  20.240   86.677 v _093_/Y (NOR2xp33_ASAP7_75t_R)
+  21.780  108.457 ^ _095_/Y (NOR3xp33_ASAP7_75t_R)
+  17.820  126.278 v _096_/Y (NOR2xp33_ASAP7_75t_R)
+  21.764  148.042 ^ _098_/Y (NOR3xp33_ASAP7_75t_R)
+  18.432  166.474 v _099_/Y (NOR2xp33_ASAP7_75t_R)
+  20.963  187.437 ^ _104_/Y (NOR3xp33_ASAP7_75t_R)
+  18.075  205.512 v _121_/Y (NOR2xp33_ASAP7_75t_R)
+  20.870  226.382 ^ _126_/Y (NOR3xp33_ASAP7_75t_R)
+  18.075  244.458 v _133_/Y (NOR2xp33_ASAP7_75t_R)
+  20.870  265.327 ^ _138_/Y (NOR3xp33_ASAP7_75t_R)
+  17.476  282.803 v _156_/Y (NOR2xp33_ASAP7_75t_R)
+  17.519  300.322 ^ _157_/Y (NOR3xp33_ASAP7_75t_R)
+  17.593  317.915 v _159_/Y (NOR2xp33_ASAP7_75t_R)
+   0.000  317.915 v sum_o[7] (out)
+          317.915   data arrival time
+
+ 330.000  330.000   max_delay
+   0.000  330.000   output external delay
+          330.000   data required time
+-----------------------------------------------------------
+          330.000   data required time
+         -317.915   data arrival time
+-----------------------------------------------------------
+           12.085   slack (MET)
+
+
